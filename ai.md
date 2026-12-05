@@ -31,3 +31,31 @@ ShotFuse is a browser-based 3D previsualization tool that helps filmmakers plan 
 SAFARI is a 3D interactive simulation prototype designed and developed in Unity using the Convai plugin. Set in a nightclub during Halloween, the experience encourages players to engage in conversations with AI-driven patrons and create unique narratives through dialogue. Each character responds and performs actions based on their individual biography, personality, and knowledge, resulting in dynamic and unscripted interactions. Originally developed as coursework for the Augmented, Virtual, and Mixed Reality courses at the Aristotle University of Thessaloniki’s Film School, the project was later refined and presented at the 2024 digital art exhibition Do Androids Dream of Electric Sheep? and MOMus’ 2025 Finisage exhibition.
 
 <a href="https://drive.google.com/file/d/1HfxJ6uo9Uhg2-Z51h9MLVfZ0gnvCLTEr/view?usp=sharing">See Demo</a>
+
+This project was presented at the DCAC 2025 Conrference and the AI art group exhibition
+"Do Androids Dream of Electric Sheep? The human condition in the age of AI".
+
+### Presented At
+
+**DCAC 2025 - AI & Applications Conference Presentation**
+
+Title: Interactive Fiction Narrative Design in the Age of AI: Observations from SAFARI
+
+Abstract:
+SAFARI is a 3D IF (Interactive Fiction) computer game using foundational AI (Artificial
+Intelligence) models. This paper presents the methodologies applied to enhance narrative content
+via interactivity with AI NPCs (Non-Player Characters) and the conclusions and observations
+regarding best practices that emerged whilst users interacted with Safari’s AI NPCs during the art
+exhibition Do Androids Dream of Electric Sheep? The Human Condition in the Age of Artificial
+Intelligence (Athens, 2024). This paper aims to provide insights into AI NPC design and
+branching narrative design through AI dialogue systems for interactive fiction works.
+
+[Extended Abstract](https://avarts.ionio.gr/dcac/2025/en/presentations/1766/)
+
+**Do Androids Dream of Electric Sheep? The human condition in the age of AI**
+
+Presented Works: SAFARI, (un)Muted (Teaser)
+<br>
+Group Exhibition
+<br>
+Athens, 21/11/2024-22/12/2024
