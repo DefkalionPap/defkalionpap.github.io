@@ -9,6 +9,7 @@ markdown: kramdown
 permalink: /:categories/:title/
 
 header_pages:
+  - ai.md
   - volcap.md
   - games.md
   - research.md
