@@ -1,31 +1,61 @@
 ---
-layout: home
-title: Bio
-permalink: /
+layout: page
+title: AI
+permalink: /ai/
 ---
 
-<div style="display: flex; align-items: flex-start; gap: 2rem; flex-wrap: wrap;">
-  <img
-    src="https://github.com/user-attachments/assets/abfc6705-09de-4acf-80d8-9b4f4c7c0537"
-    width="576"
-    alt="Portrait"
-    style="max-width: 100%; height: auto;"
+
+
+<div align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/3b874527-b8cb-4edd-b55f-76af89d720df"
+    width="619"
+    alt="image"
   />
-
-  <div style="flex: 1; min-width: 280px;">
-    <p>Hello, I’m Defkalion, a freelance VR and game developer based in Thessaloniki, Greece. I hold an Integrated Master’s degree from the Film School at Aristotle University of Thessaloniki (AUTh), where I studied film and virtual-augmented-mixed reality. I graduated with a score of 9.15/10 (“Excellent”). I’m also certified in UX Design by Google and Game Design by CalArts.</p>
-
-    <p>During my studies, I interned at the Centre for Research and Technology Hellas (CERTH) as an XR Tool Developer and at Onassis General High School of Thessaloniki as an XR Cinema Educator. I also volunteered as a film critic for the 2025 Reykjavik International Film Festival.</p>
-
-    <p>My professional and research interests include virtual reality, user experience design, game design and development. I have experience creating levels in Unity and Unreal Engine, scripting in C# for Unity, and building gameplay systems with Unreal Engine Blueprints. I also make prototypes using Figma and Max/MSP.</p>
-
-    <p>I’m authorized to work throughout the European Union and the United States.</p>
-
-    <p><a href="mailto:deucalionpapadopoulos@gmail.com">Contact me</a></p>
-  </div>
 </div>
 
-## Skills
-### Game Development - Unity/C#
-### Game Design - GDDs, Level Design (Unity & Unreal Engine), RMDA Framework
-### UX Design - Competitive Audits, Archetypes and Personas, Prototype Development, UX Evaluation
+## ShotFuse
+ShotFuse is a browser-based 3D previsualization tool that helps filmmakers plan shots before production. In a workspace, users can build scenes with actors, props, sets, cameras, and editable lights; block movement; test framing; and review ideas together. Crews can collaborate through view, comment, or editing links, use built-in and custom 3D assets, revisit versions, and share interactive previews or MP4 exports. Designed for independent filmmakers, students, and production teams, ShotFuse brings creative planning into one workflow across devices. I built the platform using Figma Make, Supabase, and Unity, with generative AI tools—including Unity AI and ChatGPT—supporting development.
+
+<a href="https://shotfuseapp.com/">Try tool</a>
+
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/249d8bd6-1eab-4a80-9ed6-657e6158c742"
+    width="619"
+    alt="SAFARI"
+  />
+</div>
+
+## SAFARI
+SAFARI is a 3D interactive simulation prototype designed and developed in Unity using the Convai plugin. Set in a nightclub during Halloween, the experience encourages players to engage in conversations with AI-driven patrons and create unique narratives through dialogue. Each character responds and performs actions based on their individual biography, personality, and knowledge, resulting in dynamic and unscripted interactions. Originally developed as coursework for the Augmented, Virtual, and Mixed Reality courses at the Aristotle University of Thessaloniki’s Film School, the project was later refined and presented at the 2024 digital art exhibition Do Androids Dream of Electric Sheep? and MOMus’ 2025 Finisage exhibition.
+
+<a href="https://drive.google.com/file/d/1HfxJ6uo9Uhg2-Z51h9MLVfZ0gnvCLTEr/view?usp=sharing">See Demo</a>
+
+This project was presented at the DCAC 2025 Conrference and the AI art group exhibition
+"Do Androids Dream of Electric Sheep? The human condition in the age of AI".
+
+### Presented At
+
+**DCAC 2025 - AI & Applications Conference Presentation**
+
+Title: Interactive Fiction Narrative Design in the Age of AI: Observations from SAFARI
+
+Abstract:
+SAFARI is a 3D IF (Interactive Fiction) computer game using foundational AI (Artificial
+Intelligence) models. This paper presents the methodologies applied to enhance narrative content
+via interactivity with AI NPCs (Non-Player Characters) and the conclusions and observations
+regarding best practices that emerged whilst users interacted with Safari’s AI NPCs during the art
+exhibition Do Androids Dream of Electric Sheep? The Human Condition in the Age of Artificial
+Intelligence (Athens, 2024). This paper aims to provide insights into AI NPC design and
+branching narrative design through AI dialogue systems for interactive fiction works.
+
+[Extended Abstract](https://avarts.ionio.gr/dcac/2025/en/presentations/1766/)
+
+**Do Androids Dream of Electric Sheep? The human condition in the age of AI**
+
+Presented Works: SAFARI, (un)Muted (Teaser)
+<br>
+Group Exhibition
+<br>
+Athens, 21/11/2024-22/12/2024
