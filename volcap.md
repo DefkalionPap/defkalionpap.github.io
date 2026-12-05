@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Tools
-permalink: /tools/
+title: VolCap
+permalink: /volcap/
 ---
 
 
