@@ -12,9 +12,9 @@ header_pages:
   - ai.md
   - volcap.md
   - games.md
-  - research.md
   - education.md
   - cv.md
 
 exclude:
+  - research.md
   - ux.md
