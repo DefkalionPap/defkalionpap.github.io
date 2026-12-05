@@ -15,8 +15,7 @@ permalink: /ai/
 </div>
 
 ## ShotFuse
-ShotFuse is a web-based 3D film previsualization platform. Create, edit, and share previs scenes so your crew can plan the shot together.
-
+ShotFuse is a browser-based 3D previsualization tool that helps filmmakers plan shots before production. In a workspace, users can build scenes with actors, props, sets, cameras, and editable lights; block movement; test framing; and review ideas together. Crews can collaborate through view, comment, or editing links, use built-in and custom 3D assets, revisit versions, and share interactive previews or MP4 exports. Designed for independent filmmakers, students, and production teams, ShotFuse brings creative planning into one workflow across devices. I built the platform using Figma Make, Supabase, and Unity, with generative AI tools—including Unity AI and ChatGPT—supporting development.
 <a href="https://shotfuseapp.com/">Try tool</a>
 
 <div align="center">
