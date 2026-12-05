@@ -31,3 +31,9 @@ Volumetric Capture Video Player is a cross-engine tool developed for Unity and U
 Volumetric Capture Player Control is a Unity tool developed under the supervision of CERTH’s Visual Computing Lab as part of my master’s thesis, HUMANOID IN DRAGONLAND: Designing a Motion-Based VR Game with Volumetric Capture. The tool enables designers and developers to use livestreamed volumetric capture content as an input for interactive, motion-based gameplay. It provides the control and integration layer needed to incorporate volumetric video into game mechanics, allowing player movement and object selection to influence the experience. The project demonstrates how volumetric capture can support immersive VR game design and create more engaging, physically interactive gameplay experiences.
 
 <a href="mailto:deucalionpapadopoulos@gmail.com">Request Info</a>
+
+This project was part of my Master's Thesis,
+
+**HUMANOIDINDRAGONLAND: DESIGNING A MOTION-BASED VR GAME WITH VOLUMETRIC CAPTURE**
+
+[Read now](https://drive.google.com/file/d/14akc128ZZnfihSbiw0AmH9cYonZ5VVCT/view?usp=sharing)
